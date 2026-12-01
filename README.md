@@ -1,7 +1,8 @@
-# dwcminh.ascii
+ASCII Art Collection
 
-Animations made entirely of text characters, written in Python.
-These are the source files behind the reels on Instagram [@dwcminh.ascii](https://instagram.com/dwcminh.ascii).
+A collection of 12 animated ASCII art projects created using Python.
+
+This repository explores the creative possibilities of text-based graphics, transforming ordinary terminal characters into animated visual experiences.
 
 ## Artworks
 
@@ -64,28 +65,128 @@ These are the source files behind the reels on Instagram [@dwcminh.ascii](https:
   </tr>
 </table>
 
-## Running a piece
+Projects Included
 
-Every folder can be run on its own:
+Project
 
-```
-cd HEART
-pip install -r requirements.txt
-python heart.py
-```
+Description
 
-## Support
+AURORA
 
-If you enjoy these pieces and want to see more, you can buy me a coffee on Ko-fi:
+Animated aurora-inspired visual
 
-[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/dwcminhascii)
+BETTA-FISH
 
-## Terms
+Betta fish ASCII animation
 
-The code is free for personal, non-commercial use. The full terms are in [LICENSE.txt](LICENSE.txt);
-each artwork folder carries a copy of the same terms.
-Please don't use the code or the artwork with AI tools (feeding it to AI models, training on it,
-or having an AI rework it).
-If you share something you made with it, please tag @dwcminh.ascii.
+CAPYBARA
 
-The images and videos belong to @dwcminh.ascii. Please ask before reusing them.
+Animated capybara artwork
+
+DUO-OWL
+
+Duolingo owl fan artwork
+
+EIFFEL-TOWER
+
+Eiffel Tower visualization
+
+FIELD
+
+ASCII field animation
+
+HEART
+
+Animated heart artwork
+
+POOLROOMS
+
+Atmospheric poolroom visualization
+
+ROSE-BOUQUET
+
+Animated ASCII flower bouquet
+
+SLEET
+
+Winter-inspired animation
+
+SNOW-GLOBE
+
+Animated snow globe
+
+UNIVERSE
+
+Universe-inspired visualization
+
+Technologies
+
+Python
+
+NumPy
+
+Pygame
+
+Mathematical transformations
+
+ASCII rendering
+
+Real-time animation
+
+Individual projects may have different dependencies.
+
+Getting Started
+
+1. Clone the repository
+
+git clone https://github.com/Touaiti-Ahmed-Yassine/ascii-art-collection.git
+cd ascii-art-collection
+
+2. Create a virtual environment
+
+python -m venv .venv
+
+3. Activate it
+
+Windows Git Bash:
+
+source .venv/Scripts/activate
+
+4. Install dependencies
+
+Install the dependencies required by the individual project you want to run.
+
+For example:
+
+python -m pip install numpy pygame
+
+5. Run an animation
+
+Example:
+
+python ROSE-BOUQUET/rose_bouquet.py
+
+Other animations can be launched using their respective Python entry-point scripts.
+
+Learning Objectives
+
+This collection provides an opportunity to explore:
+
+ASCII-based graphical rendering.
+
+Python animation techniques.
+
+Mathematical modeling and transformations.
+
+Working with NumPy arrays.
+
+Real-time visualization using Pygame.
+
+Creative programming and terminal graphics.
+
+Created as a personal exploration of Python, ASCII art, and creative programming.
+
+
+
+
+
